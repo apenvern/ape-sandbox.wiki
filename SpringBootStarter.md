@@ -30,3 +30,19 @@ Minimale configuration for spring boot
 		</plugins>
 	</build>
 ```
+
+Spring Boot configuration
+
+The class is responsible for the startup and basic configuration of Spring Boot. This is the first entry point for Spring.
+@EnableAutoConfiguration tells Spring Boot to start adding beans based on classpath settings, other beans, and various property settings.
+@ComponentScan Configures component scanning directives for use with @Configuration classes. Provides support parallel with Spring XML's <context:component-scan> element.
+
+```java
+@EnableAutoConfiguration
+@ComponentScan(basePackages = {"com.github.ape.spring"})
+public class AppConfig {
+  public static void main(String[] args) {
+    SpringApplication.run(AppConfig.class, args);
+  }
+}
+```
