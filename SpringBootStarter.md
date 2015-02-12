@@ -52,6 +52,7 @@ public class AppConfig {
 ### Create the controller
 
 Simple Hello world REST controller.
+
 **@RestController** is the same as @Controller and @ResponseBody. All your method will have a {@code @ResponseBody}.
 
 ```java
