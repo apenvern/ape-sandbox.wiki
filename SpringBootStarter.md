@@ -31,7 +31,7 @@ Minimale configuration for spring boot
 	</build>
 ```
 
-Spring Boot configuration
+### Spring Boot configuration
 
 The class is responsible for the startup and basic configuration of Spring Boot. This is the first entry point for Spring.
 
@@ -46,5 +46,22 @@ public class AppConfig {
   public static void main(String[] args) {
     SpringApplication.run(AppConfig.class, args);
   }
+}
+```
+
+### Create the controller
+
+Simple Hello world REST controller.
+@RestController is the same as @Controller and @ResponseBody. All your method will have a {@code @ResponseBody}.
+
+```java
+@RestController
+public class HelloController {
+
+  @RequestMapping("/hello")
+  public String index() {
+    return "Hello World";
+  }
+
 }
 ```
