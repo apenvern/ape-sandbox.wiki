@@ -74,4 +74,4 @@ Run the following mvn command :
 mvn spring-boot:run
 ```
 
-Test the controller : http://localhost:8080/hello
+Test the controller : [http://localhost:8080/hello](http://localhost:8080/hello)
