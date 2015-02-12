@@ -34,8 +34,10 @@ Minimale configuration for spring boot
 Spring Boot configuration
 
 The class is responsible for the startup and basic configuration of Spring Boot. This is the first entry point for Spring.
-@EnableAutoConfiguration tells Spring Boot to start adding beans based on classpath settings, other beans, and various property settings.
-@ComponentScan Configures component scanning directives for use with @Configuration classes. Provides support parallel with Spring XML's <context:component-scan> element.
+
+**@EnableAutoConfiguration** tells Spring Boot to start adding beans based on classpath settings, other beans, and various property settings.
+
+**@ComponentScan** Configures component scanning directives for use with @Configuration classes. Provides support parallel with Spring XML's <context:component-scan> element.
 
 ```java
 @EnableAutoConfiguration
