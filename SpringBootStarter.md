@@ -1,6 +1,6 @@
 Spring Boot Starter in a few steps.
 
-### Maven configuration
+#### Maven configuration
 
 Minimale configuration for spring boot 
 
@@ -31,7 +31,7 @@ Minimale configuration for spring boot
 	</build>
 ```
 
-### Spring Boot configuration
+#### Spring Boot configuration
 
 The class is responsible for the startup and basic configuration of Spring Boot. This is the first entry point for Spring.
 
@@ -49,7 +49,7 @@ public class AppConfig {
 }
 ```
 
-### Create the controller
+#### Create the controller
 
 Simple Hello world REST controller.
 
@@ -66,3 +66,12 @@ public class HelloController {
 
 }
 ```
+
+#### Start Spring Boot
+
+Run the following mvn command :
+```shell
+mvn spring-boot:run
+```
+
+Test the controller : http://localhost:8080/hello
