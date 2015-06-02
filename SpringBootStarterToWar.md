@@ -1,5 +1,7 @@
 Configuration for change Spring Boot App to war application.
 
+Spring Boot Reference Guide : http://docs.spring.io/spring-boot/docs/current-SNAPSHOT/reference/htmlsingle/#howto-create-a-deployable-war-file
+
 We start from Spring Boot Starter [[SpringBootStarter]].
 
 #### Spring configuration 
