@@ -33,7 +33,7 @@ Run the following mvn command :
 ```shell
 mvn clean verify cargo:run
 ```
-Test the controller : [http://localhost:8081/spring-boot-admin/](http://localhost:8081/spring-boot-admin/)
+Access to the admin : [http://localhost:8081/spring-boot-admin/](http://localhost:8081/spring-boot-admin/)
 
 ## Configuration of spring-boot-actuator-starter
 
@@ -63,10 +63,7 @@ For add the time of the build we add the following properties :
 In your application configuration file add the following configuration : 
 
 ```yaml
-# Fichier de configuration du build maven de l application Antenne WS
-# Ce fichier est au format Yaml attention il ne faut pas remplacer les espaces par des tabulations.
-
-# Information sur l'application
+# Application information inject by maven build.
 info:
   artifact: @project.artifactId@
   name: @project.name@
@@ -79,3 +76,28 @@ spring.boot.admin:
   url: http://localhost:8081/spring-boot-admin
   client.serviceUrl: http://localhost:8080/tomcat/
 ```
+
+## Logback configuration
+
+If your application use Logback add the following configuration in the logback configuration file : 
+
+```xml
+	<include resource="org/springframework/boot/logging/logback/base.xml"/>
+	<jmxConfigurator/>
+```
+
+#### Start Spring application client
+
+Run the following mvn command :
+```shell
+mvn clean verify cargo:run
+```
+Test the application :
+
+Spring Health : [http://localhost:8080/tomcat/health](http://localhost:8080/tomcat/health)
+Spring env : [http://localhost:8080/tomcat/env](http://localhost:8080/tomcat/env)
+Spring status : [http://localhost:8080/tomcat/status](http://localhost:8080/tomcat/status)
+
+The client will connect to the server and you should see the client in the [admin interface](http://localhost:8081/spring-boot-admin/) 
+
+
