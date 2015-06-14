@@ -94,9 +94,9 @@ mvn clean verify cargo:run
 ```
 Test the application :
 
-Spring Health : [http://localhost:8080/tomcat/health](http://localhost:8080/tomcat/health)
-Spring env : [http://localhost:8080/tomcat/env](http://localhost:8080/tomcat/env)
-Spring status : [http://localhost:8080/tomcat/status](http://localhost:8080/tomcat/status)
+* Spring Health : [http://localhost:8080/tomcat/health](http://localhost:8080/tomcat/health)
+* Spring env : [http://localhost:8080/tomcat/env](http://localhost:8080/tomcat/env)
+* Spring status : [http://localhost:8080/tomcat/status](http://localhost:8080/tomcat/status)
 
 The client will connect to the server and you should see the client in the [admin interface](http://localhost:8081/spring-boot-admin/) 
 
